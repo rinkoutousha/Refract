@@ -10,7 +10,8 @@ Refract（リフラクト）は、VRChat アバター改変の面倒な調整（
 このリポジトリは配布と案内のためのもので、ソースコードは置いていません。
 
 ## ダウンロード
-- BOOTH：公開準備中です。0円版と、要望フォーラムに参加できる有料版を用意します。機能は同じです。
+- BOOTH：https://rinkoutousha.booth.pm/ （商品ページは公開準備中です）
+  0円版と、要望フォーラムに参加できる有料版を用意します。機能は同じです。
 - VCC / ALCOM（VPM）：ベータの間に準備します。用意できたら Discord でお知らせします。
 
 ## 対応環境
@@ -47,7 +48,7 @@ Refract は無保証です。Refract は個人が作った非公式のツール�
 ### English
 Refract is a Unity tool that takes care of the tedious parts of VRChat avatar editing (performance ranks, limits, download size, synced parameters) for both PC and Quest (Android / iOS). The open beta is being prepared.
 
-- Download: BOOTH (coming soon)
+- Download: BOOTH (https://rinkoutousha.booth.pm/, product page coming soon)
 - Manual (Japanese): [docs/manual.md](docs/manual.md)
 - Bug reports: official Discord (https://discord.gg/g76tys6CuT)
 - License: MIT License + Commons Clause. Selling Refract itself is not allowed; avatars and outfits converted with it may be sold. See [LICENSE](LICENSE).
