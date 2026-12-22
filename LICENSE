@@ -1,0 +1,110 @@
+"Commons Clause" License Condition v1.0
+
+The Software is provided to you by the Licensor under the License, as defined
+below, subject to the following condition.
+
+Without limiting other conditions in the License, the grant of rights under the
+License will not include, and the License does not grant to you, the right to
+Sell the Software.
+
+For purposes of the foregoing, "Sell" means practicing any or all of the rights
+granted to you under the License to provide to third parties, for a fee or
+other consideration (including without limitation fees for hosting or
+consulting/ support services related to the Software), a product or service
+whose value derives, entirely or substantially, from the functionality of the
+Software. Any license notice or attribution required by the License must also
+include this Commons Clause License Condition notice.
+
+Software: Refract
+License: MIT License
+Licensor: ほたる
+
+---------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 ほたる
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+
+Additional notes from the Licensor
+
+1. Third-party code. The Commons Clause condition above does not apply to
+   third-party code included in the Software and listed in
+   THIRD_PARTY_NOTICES.md. That code stays under its own license.
+2. Your avatars. Avatars, outfits and other content that you convert or edit
+   with the Software are not restricted by the Commons Clause condition. You
+   may sell them, as long as the Software itself is not included.
+3. Paid services. A paid service whose result consists solely or mainly of
+   running the Software, such as a paid "Quest conversion" service, is Selling
+   the Software under the condition above. Using the Software as one part of
+   broader paid avatar-editing work, where most of the work is your own, is
+   allowed.
+4. Redistribution. If you redistribute the Software or a modified version,
+   keep this LICENSE file as it is, state clearly on the distribution page
+   that the original is "Refract" by ほたる, and give a modified version a
+   different name. Do not call a redistributed or modified version Refract,
+   original or official.
+5. Permission. If you want to use the Software in a way the condition above
+   does not allow, contact the Licensor. Permission may be given case by case.
+
+---------------------------------------------------------------------------
+
+日本語の参考訳と補足(正式な文章は上の英文です)
+
+Refract は MIT License に Commons Clause(販売を禁止する条件)を加えたライセンスです。
+
+してもいいこと
+- 個人・法人を問わず、無料で使うこと
+- Refract を使って、ご自分のアバターを変換・アップロードすること
+- Refract のコードを改変して使うこと
+- Refract や改変版を、無料で再配布すること(下の条件を守ってください)
+- Refract で変換・改変したアバターや衣装を販売すること(Refract 本体は同梱しないでください)
+- ほかの改変作業の一部として Refract を使い、その改変を有料で請け負うこと
+
+してはいけないこと
+- Refract を販売すること(改変版、ほかの商品への同梱、名前を変えての販売も含みます)
+- Refract で変換するだけ、またはそれが作業の大半になる有料サービスを行うこと(Quest 対応の代行など)
+- 改変版や再配布したものを「Refract」「オリジナル」「公式」と名乗ること
+
+再配布するときの条件
+- この LICENSE ファイルをそのまま同梱すること
+- オリジナルが「Refract(作者:ほたる)」であることを、配布ページにわかりやすく書くこと
+- 改変版は、Refract と見分けられる別の名前で配布すること
+
+第三者のコード
+- THIRD_PARTY_NOTICES.md に書いた第三者のコード(lilToon 由来の部分など)には、
+  Commons Clause の条件は及びません。それぞれのライセンスに従います。
+
+免責
+- Refract は無保証です。ご利用はすべて自己責任でお願いします。
+- Refract を使ったことで起きたいかなる問題や損害(データやプロジェクトの破損、
+  アップロードの失敗、見た目や動きの不具合、アカウントへの影響、ほかのツールとの
+  相性など)について、作者は一切の責任を負いません。
+- 使う前に、必ずプロジェクトのバックアップを取ってください。
+- VRChat やほかのツールの仕様が変わると、正しく動かなくなることがあります。
+- アバターや衣装を Quest 向けにアップロードしてよいかは、それぞれの作者さんの
+  利用規約に従ってください。
+- 不具合の修正、質問への回答、今後の更新は、お約束できません。
+- Refract は個人が作った非公式のツールで、VRChat Inc. とは関係ありません。
+
+販売や有料のサービスで使いたい場合は、作者に個別にご相談ください。内容によって
+許可することがあります。
