@@ -5,23 +5,27 @@
 
 Refract（リフラクト）は、VRChat アバター改変の面倒な調整（ランクや上限、重さ、同期パラメータなど）をまとめて引き受ける Unity ツールです。PC 版にも Quest（Android / iOS）版にも使えます。
 
-> いまはオープンベータ（開発中の公開テスト）の準備中です。不具合が残っているので、使う前にプロジェクトのバックアップを取ってください。
+> いまはオープンベータ（開発中の公開テスト）です。不具合が残っていることがあるので、使う前にプロジェクトのバックアップを取ってください。
 
 このリポジトリは配布と案内のためのもので、ソースコードは置いていません。
 
 ## ダウンロード
-- BOOTH：https://rinkoutousha.booth.pm/ （商品ページは公開準備中です）
-  0円版と、要望フォーラムに参加できる有料版を用意します。機能は同じです。
+- BOOTH：[Refract の商品ページ](https://rinkoutousha.booth.pm/items/9493753)
+  無料版と、要望フォーラムに参加できる支援版があります。機能は同じです。
 - VCC / ALCOM（VPM）：ベータの間に準備します。用意できたら Discord でお知らせします。
 
 ## 対応環境
 - Unity 2022.3
-- VRChat SDK - Avatars 3.8.1 以降
+- VRChat SDK - Avatars 3.8.1 以降（最新版がおすすめです。動作確認は 3.10.7）
 - NDMF 1.15.0 以降（Modular Avatar に含まれています）
 - Quest / Android 向けには Android Build Support、iOS 向けには iOS Build Support を Unity Hub で追加してください
 
 ## 使い方
-[説明書](docs/manual.md)をご覧ください。
+1. BOOTH でダウンロードした zip を展開し、中の unitypackage を Unity のプロジェクトに入れます
+2. ヒエラルキーでアバターを右クリックし、「Refract」→「アバターに追加」を選びます
+3. インスペクターの「Refract を開く」を押して、画面の案内どおりに進みます
+
+くわしい手順は、zip に入っている README をご覧ください。機能の一覧は[説明書](docs/manual.md)にあります（0.53 のころの内容なので、いまの画面と違うところがあります）。
 
 ## 見つかっている不具合
 [既知の不具合一覧](docs/known-issues.md)にまとめています。報告の前にのぞいてみてください。
@@ -46,10 +50,10 @@ Refract は無保証です。Refract は個人が作った非公式のツール�
 ---
 
 ### English
-Refract is a Unity tool that takes care of the tedious parts of VRChat avatar editing (performance ranks, limits, download size, synced parameters) for both PC and Quest (Android / iOS). The open beta is being prepared.
+Refract is a Unity tool that takes care of the tedious parts of VRChat avatar editing (performance ranks, limits, download size, synced parameters) for both PC and Quest (Android / iOS). It is now in open beta.
 
-- Download: BOOTH (https://rinkoutousha.booth.pm/, product page coming soon)
-- Manual (Japanese): [docs/manual.md](docs/manual.md)
+- Download: [BOOTH product page](https://rinkoutousha.booth.pm/items/9493753) (free edition, plus supporter editions with the same features)
+- Manual (Japanese): see the README in the zip. [docs/manual.md](docs/manual.md) lists the features as of 0.53
 - Bug reports: official Discord (https://discord.gg/g76tys6CuT)
 - License: MIT License + Commons Clause. Selling Refract itself is not allowed; avatars and outfits converted with it may be sold. See [LICENSE](LICENSE).
 - Refract is an unofficial tool made by an individual and is not affiliated with VRChat Inc.
